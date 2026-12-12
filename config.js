@@ -100,7 +100,7 @@ window.BIO = {
       title: 'my time',
       timezone: 'Asia/Kolkata',
       label: 'India · IST',
-      hour12: false,                 // true = 7:41 PM, false = 19:41
+      hour12: true,                 // true = 7:41 PM, false = 19:41
     },
     activity: {
       show: true,
@@ -147,8 +147,8 @@ window.BIO = {
     joinText: 'Join',
     list: [
       { invite: 'Gm3AtHPzeV', role: 'Founder' },            // Leaf Advertising
-      { invite: 'NZ5qfyQUNc', role: 'Director Executive' }, // Free Promotions
-      { invite: 'adverts',    role: 'Trial Moderator' },    // Obsidian Advertising
+      { invite: 'BgnTUrh2PX', role: 'Aadvertise Your Server' }, // AYS
+      { invite: 'ua-advertising-983389622593802290',    role: 'Developer' },    // Obsidian Advertising
       { invite: 'nDYAGjKdx2', role: 'Moderator' },          // Steal cash from others
       { invite: 'ShmeDYqrUs', role: 'Moderator' },
       { invite: 'hhuN5Sxc4',  role: 'Moderator' },
