@@ -1,19 +1,30 @@
-# Discord portfolio — Aurora glass (v6)
+# Leafy · green bio page 🍃
 
-One page: your profile (pulled live from Discord), a showcase of your bot with its features and how people get it, socials and optional extra sections — glass cards over drifting colour blobs. Server cards are still built in (hidden with `servers.show`).
+A snap-scrolling bio site with three pages (**Profile → Servers → Bot**) and a bottom dock to switch between them.
 
-**Two files only:** `index.html` (never edit) and `config.js` (edit everything here — every setting has a note).
+- **Profile:** a bento layout with your card (orbiting leaves, typed roles, live status), plus boxes for about me, a clock dial, what you're doing right now (Spotify/game), a vinyl music player, and where you work.
+- **Background:** falling leaves that dodge your mouse, fireflies, a soft aurora glow and film grain. Clicking pops out leaves, and tiny leaves follow your cursor.
+- **Enter screen:** a sprout grows. Tapping it bursts leaves and starts the music.
 
-## GitHub Pages
-Repo `<username>.github.io` → upload both files to the root → Settings → Pages → Deploy from branch `main` / root. Edits to `config.js` go live within a minute (hard-refresh).
+## Customize
+**Everything is in `config.js`**: text, buttons, widgets, servers, bot, colours, fonts, sizes, background, every animation, and the cursor effects. Every setting has a note next to it.
+The only things in `index.html` you might edit are the link-preview lines at the top (what Discord shows when you paste your link).
 
-## config.js sections
-`profile` · `nav` · `hero` (rightPanel: `bot` / `servers` / `stats` / `none`) · `bots` (name, tagline, emoji/icon, healthUrl for a live online badge, summary, highlight chips, feature cards, the access box with requirements) · `servers` · `socials` · `sections` · `footer` · `theme` · `effects` · `meta` · `customCss`.
+## Files
+| File | What it is |
+|---|---|
+| `index.html` | the page (don't edit, except the preview lines at the top) |
+| `config.js` | **all your settings** |
+| `music/` | your mp3 files |
+| `og.jpg` | the link-preview picture (1200×630) |
+| `oembed.json` | the author line in the link preview |
+| `.github/workflows/static.yml` | publishes to GitHub Pages automatically |
 
-Rules: text in quotes, numbers without, switches `true`/`false`, every line ends with a comma. If the page says "Portfolio could not load", a line is malformed and the message says what.
+## Live Discord (Lanyard)
+Stay in **discord.gg/lanyard**. Your avatar, decoration, status, custom status, Spotify and games update live.
 
-## Live bot badge
-`bots.list[].healthUrl` points at the bot's `/health` page; the bot answers with CORS so the badge shows "online · N servers". Blank to hide.
+## Music
+Upload an mp3 to `music/` (for example `music/sunset.mp3`) and list it in `config.js` → `music.tracks`. If a file is missing, the player hides itself.
 
-## Link previews
-Discord/Twitter/WhatsApp read `og:*` tags from `index.html` without running JavaScript, so they are hard-coded near the top of the file; `og.png` (1200×630) is the banner and `oembed.json` adds the author line. Edit those to change the preview. Buttons in the preview come from the `discord:component-embed` JSON block right below those tags (Discord's component embeds, max 3000 bytes) — edit the labels/urls there; keep it valid JSON. Test any change at https://discord.com/developers/embeds.
+## Servers
+Add `{ invite: 'CODE', role: 'Your role' }` to `servers.list`. Use **never-expire** invites. Server banners show automatically if the server has one.

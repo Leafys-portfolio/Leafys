@@ -1,235 +1,269 @@
 // ╔══════════════════════════════════════════════════════════════════════════════╗
-// ║  PORTFOLIO SETTINGS — this is the ONLY file you edit.                        ║
+// ║                         🍃  CUSTOMIZE EVERYTHING HERE  🍃                      ║
 // ║                                                                              ║
-// ║  HOW TO EDIT                                                                 ║
+// ║  This is the ONLY file you need to edit. index.html reads everything from    ║
+// ║  here. Sections:                                                             ║
+// ║     1. YOU            6. SERVERS PAGE      11. CURSOR & CLICKS               ║
+// ║     2. ENTER SCREEN   7. BOT PAGE          12. PAGE INFO                     ║
+// ║     3. PROFILE PAGE   8. COLOURS & FONTS                                     ║
+// ║     4. WIDGETS        9. BACKGROUND                                          ║
+// ║     5. MUSIC         10. ANIMATIONS                                          ║
+// ║                                                                              ║
+// ║  RULES                                                                       ║
 // ║  • Text goes inside quotes:        name: 'Leafy',                            ║
 // ║  • On/off switches are true/false: show: true,                               ║
-// ║  • Numbers have no quotes:         size: 96,                                 ║
-// ║  • Colours are hex codes:          '#ff8800'  (pick at https://htmlcolorcodes.com)
+// ║  • Numbers have no quotes:         count: 26,                                ║
+// ║  • Colours are hex codes:          '#4ade80'  (pick at htmlcolorcodes.com)   ║
 // ║  • Lists are in [ square brackets ], items separated by commas.              ║
-// ║  • Every line ends with a comma. Don't delete a setting — set it to '' or    ║
-// ║    false instead. Lines starting with // are notes and are ignored.          ║
+// ║  • Every line ends with a comma. Lines starting with // are notes.           ║
+// ║  • Broke something? The page shows a red box. Undo your last edit.           ║
 // ║  • After saving on GitHub, the site updates in ~1 minute (hard-refresh).     ║
+// ║                                                                              ║
+// ║  ICONS you can use anywhere it says icon:                                    ║
+// ║    pin code leaf headphones gamepad flame tree shield crown star heart bot   ║
+// ║    music users sparkle link clock check snowflake sprout globe coffee        ║
+// ║    discord youtube twitter instagram github tiktok twitch website email     ║
+// ║    reddit steam spotify telegram roblox                                      ║
 // ╚══════════════════════════════════════════════════════════════════════════════╝
-window.PORTFOLIO = {
+window.BIO = {
 
   // ══════════════════════════════════════════════════════════════════════════
   //  1. YOU
   // ══════════════════════════════════════════════════════════════════════════
+  discordId: '1314899151640858674', // live avatar, status, Spotify & games via Lanyard (stay in discord.gg/lanyard)
+
+  // ══════════════════════════════════════════════════════════════════════════
+  //  2. ENTER SCREEN: a sprout grows, you tap, leaves burst out.
+  //     Browsers only allow music to autoplay after a tap, so keep this on if you use music.
+  // ══════════════════════════════════════════════════════════════════════════
+  enter: {
+    show: true,
+    text: 'tap to grow',             // shown in the fancy italic font
+    subtext: 'leafy.bio',            // small text under it. '' hides it
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  //  3. PROFILE PAGE
+  // ══════════════════════════════════════════════════════════════════════════
   profile: {
-    link: 'https://discord.com/users/1314899151640858674', // your Discord profile link. Name, @tag and avatar are fetched from it automatically.
-    name: '',             // leave '' to use your Discord display name, or type any name to override
-    tag: '',              // leave '' to use your @username, or type anything
-    avatar: '',           // leave '' to use your Discord avatar, or paste an image link
-    headline: 'Moderator · Bot developer',  // small label above your name
-    bio: 'I moderate advertising & promotion communities and build StaffHub — a staff-management bot I set up for servers myself.',
-    location: 'India',    // '' hides it
-    timezone: 'Asia/Kolkata', // shows your local time. '' hides it
-    tags: ['Moderation', 'Advertising servers', 'Partnerships', 'Bot development'], // skill chips. [] hides them
-    status: '',           // '' = live from Lanyard (join discord.gg/lanyard once). Or force: 'online' / 'idle' / 'dnd' / 'offline'
-    activity: '',         // '' = live from Lanyard. Or type your own line
-  },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  //  2. NAVBAR
-  // ══════════════════════════════════════════════════════════════════════════
-  nav: {
-    show: true,
-    brand: 'name',        // 'name' · 'avatar' · 'both' · 'none'
-    links: [              // '#home' / '#bot' / '#servers' / '#socials' scroll to sections; any https:// link works too
-      { label: 'Home', href: '#home' },
-      { label: 'StaffHub', href: '#bot' },
-      { label: 'Socials', href: '#socials' },
+    name: 'Leafy',                   // '' = your Discord display name
+    avatar: '',                      // '' = live Discord avatar, or paste an image link
+    showDecoration: true,            // your Discord avatar decoration
+    showUsername: true,              // @username under the name
+    showStatus: true,                // status pill: online dot + custom status
+    roles: [                         // typed out one by one under your name. [] hides it
+      'Discord moderator',
+      'Founder of Leaf Advertising',
+      'Bot developer',
+      'Programmer',
     ],
-    button: { show: true, label: 'Discord ↗', url: '' }, // url '' = your Discord profile
-    hideOnScroll: false,
-  },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  //  3. HERO (the first screen)
-  // ══════════════════════════════════════════════════════════════════════════
-  hero: {
-    layout: 'split',      // 'split' = glass card left + panel right · 'center' = one centred card
-    avatarSize: 96,
-    showStatusDot: true,
-    showHeadline: true,
-    showTag: true,
-    showBio: true,
-    showMeta: true,
-    showTags: true,
-    buttons: [            // style: 'solid' or 'glass'. url '' = your Discord profile. '#bot' / '#servers' / '#socials' scroll.
-      { label: 'Discord profile', url: '', style: 'solid' },
-      { label: 'See StaffHub', url: '#bot', style: 'glass' },
+    meta: [                          // small icon line. url is optional
+      { icon: 'pin',  text: 'India' },
+      { icon: 'code', text: 'Programmer' },
+      { icon: 'leaf', text: 'Leaf ads', url: 'https://discord.gg/Gm3AtHPzeV' },
     ],
-    rightPanel: 'bot',    // what the right side shows: 'bot' = the bot card · 'servers' = server tiles · 'stats' = big numbers · 'none'
-    rightTiles: 7,        // ('servers' panel only) how many server tiles to show
-    statsTile: { show: true, text: '{servers} im staff in, {members}+ members reached' }, // ('servers' / 'stats' panel only)
-  },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  //  4. BOT SHOWCASE — your bot(s), what they do, and how people get them
-  //  Each bot: name, tagline, emoji or icon (image link), summary, highlights (chips), features (cards),
-  //  healthUrl (the bot's /health address → live "online · N servers" badge), and the access box.
-  // ══════════════════════════════════════════════════════════════════════════
-  bots: {
-    show: true,
-    eyebrow: 'My bot',
-    title: 'StaffHub — staff utility for Discord',
-    intro: 'Applications, verification, roster, strikes, breaks and a full admin dashboard — everything a staff team needs, in one bot.',
-    heroButton: 'See features',           // the button on the hero bot card
-    list: [
-      {
-        name: 'StaffHub',
-        tagline: 'Staff management bot · private, set up by me',
-        emoji: '🧑‍💼',                      // used if icon is empty
-        icon: '',                           // image link for the bot's avatar (optional)
-        healthUrl: 'https://staff-utility.apps.bot-hosting.cloud/health', // '' to hide the live badge
-        summary: 'StaffHub runs the whole staff pipeline for a server: people apply, managers review, accepted staff get verified with the right roles and nickname, and everything after that — promotions, strikes, breaks, activity — is tracked automatically and managed from a web dashboard. Works with a separate staff server or inside a single server.',
-        highlights: ['Admin dashboard', 'Components V2', 'Live roster', 'Image cards', 'Per-server identity', 'Single or dual server'],
-        features: [
-          { icon: '📝', title: 'Applications', text: 'Custom questions by DM or in-server. Managers Accept, Deny or open a private Interview channel with one click.' },
-          { icon: '🪪', title: 'Verification', text: 'Accepted applicants post proof; a manager picks their position from a dropdown and roles + nickname are set in both servers.' },
-          { icon: '🗂️', title: 'Roster & ranks', text: 'Departments and positions with one role each. A live roster message with generated image cards updates itself.' },
-          { icon: '⬆️', title: 'Promotions & demotions', text: 'Change a position and the old roles swap out, nickname tag updates, announcement posts — automatically.' },
-          { icon: '⚠️', title: 'Strikes', text: 'Strike limit with alert / demote / remove actions, optional expiry, full history on every record.' },
-          { icon: '🌴', title: 'Breaks (LOA)', text: 'Staff request time off, managers approve, LOA role is applied and removed on the return date.' },
-          { icon: '📈', title: 'Activity & reports', text: 'Messages, mod actions, interviews and reviews scored into a leaderboard; weekly report with inactive staff.' },
-          { icon: '📊', title: 'Live overview', text: 'One self-updating message in the staff server: what needs a manager, who is on break, who went quiet.' },
-          { icon: '📖', title: 'Auto guides', text: 'Channel and role guides in the main server that rebuild themselves and sync channel topics.' },
-          { icon: '🧩', title: 'Embed builder', text: 'Visual editor for Components V2 messages with buttons, select menus, role-giving and private multi-page replies.' },
-          { icon: '💬', title: 'DM onboarding', text: 'New staff get a welcome image card, a timezone picker and the staff guide as pages with Next / Back.' },
-          { icon: '🪪', title: 'Identity & presence', text: 'Per-server nickname, avatar, banner and Nitro-style name effects; bot status that follows a daily schedule.' },
-        ],
-        access: {
-          badge: 'Owner-authenticated — only I can add it',
-          title: 'Want StaffHub in your server?',
-          text: 'The bot is locked to my account, so it cannot be invited with a link. DM me on Discord, tell me about your server, and I will add it and set it up with you — departments, channels, roles and messages.',
-          button: { label: 'DM me to get it', url: '' },   // url '' = your Discord profile
-          requirementsTitle: 'What I need from you',
-          requirements: [
-            'Give me a Director of Development role (or an Administrator role) in your server — permanently, so I can maintain and update the bot.',
-            'The bot needs Administrator (or Manage Roles, Manage Nicknames, Manage Channels) and its role above your staff roles.',
-            'A quick call or chat to set up departments, positions and channels — about 15 minutes.',
-            'Keep me in the server for as long as you use the bot; removing my role removes support.',
-          ],
-        },
-      },
+    badges: [                        // round badges. Hover/tap shows the label. [] hides them
+      { icon: 'flame', label: 'Active staff' },
+      { icon: 'tree',  label: 'Christmas 2026' },
+      { icon: 'leaf',  label: 'Leaf founder' },
+      { icon: 'bot',   label: 'Bot developer' },
+    ],
+    socials: [                       // icon buttons. url '' on discord = your profile
+      { icon: 'discord', label: '@._maple1', url: '' },
+      { icon: 'email',   label: 'Email',     url: 'mailto:undeadisop@gmail.com' },
+      // { icon: 'github',  label: 'GitHub',  url: 'https://github.com/yourname' },
+      // { icon: 'youtube', label: 'YouTube', url: 'https://youtube.com/@yourchannel' },
+    ],
+    buttons: [                       // big buttons on the profile card. url '' = your Discord profile, '#servers' / '#bot' = go to that page
+      { label: 'DM me', icon: 'discord', url: '', style: 'solid' },
+      { label: 'Where I work', icon: 'users', url: '#servers', style: 'ghost' },
     ],
   },
 
   // ══════════════════════════════════════════════════════════════════════════
-  //  5. SERVERS — hidden now (show: false). Set show: true and rightPanel: 'servers' to bring them back.
+  //  4. WIDGETS: the boxes next to your profile card
+  // ══════════════════════════════════════════════════════════════════════════
+  widgets: {
+    about: {
+      show: true,
+      title: 'about me',
+      text: "Heya, I'm Leafy! I'm a Discord moderator, admin and owner in multiple servers, including my own Leaf Advertising. I'm 16 years old and a proud Indian.",
+      tags: [
+        { icon: 'headphones', text: 'Music' },
+        { icon: 'gamepad',    text: 'Gaming' },
+        { icon: 'leaf',       text: 'Leaf' },
+        { icon: 'code',       text: 'Coding' },
+      ],
+    },
+    clock: {
+      show: true,
+      title: 'my time',
+      timezone: 'Asia/Kolkata',
+      label: 'India · IST',
+      hour12: false,                 // true = 7:41 PM, false = 19:41
+    },
+    activity: {
+      show: true,
+      title: 'right now',
+      idleText: 'Not doing anything right now',
+      showSpotify: true,
+      showGames: true,
+    },
+    staff: {                         // teaser box that links to the servers page
+      show: true,
+      title: 'where i work',
+      text: 'Staff in {count} servers',  // {count} = number of servers
+      button: 'See all',
+    },
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  //  5. MUSIC: spinning vinyl player. Upload mp3s into the "music" folder.
+  //     If a file is missing the player hides itself. tracks: [] = no player.
+  // ══════════════════════════════════════════════════════════════════════════
+  music: {
+    title: 'on repeat',
+    volume: 0.35,                    // 0 to 1
+    shuffle: false,
+    autoplay: true,                  // start after the enter screen
+    tracks: [
+      { title: 'sunset.', artist: 'chill mix', src: 'music/sunset.mp3', cover: '' }, // cover '' = leaf
+      // { title: 'song 2', artist: 'artist', src: 'music/song2.mp3', cover: '' },
+    ],
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  //  6. SERVERS PAGE: live name, icon, banner, online & members from each invite
   // ══════════════════════════════════════════════════════════════════════════
   servers: {
-    show: false,
-    eyebrow: 'Showcase',
-    title: 'Servers I help run',
-    intro: 'Live numbers straight from Discord — tap a card to join.',
-    columns: 3,
-    showOnline: true, showMembers: true, showSince: true, showRole: true, showJoin: true,
-    labels: { online: 'online', members: 'members', since: 'since', join: 'Join ↗', unavailable: 'Live stats unavailable' },
-    list: [
-      { invite: 'NZ5qfyQUNc',   role: 'Director Executive', since: '2023' }, // Free Promotions
-      { invite: 'adverts',      role: 'Trial Moderator',  since: '2026' },   // Obsidian Advertising
-      { invite: 'nDYAGjKdx2',   role: 'Moderator',        since: '' },       // Steal cash from others
-      { invite: 'ShmeDYqrUs',   role: 'Moderator',        since: '2026' },
-      { invite: 'hhuN5Sxc4',    role: 'Moderator',        since: '' },
-      { invite: '7xx9zZVDMa',   role: 'Server Builder',   since: '' },       // Jane and Joe Club
-      { invite: 'recruitments', role: 'Former Staff',     since: '2026' },   // GenreHub
-      { invite: 'SWatQW56tC',   role: 'Former Staff',     since: '' },
-    ],
-  },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  //  6. SOCIALS
-  //  icon: discord · youtube · twitter · instagram · github · tiktok · twitch · website · email · reddit · steam · spotify · telegram · roblox
-  // ══════════════════════════════════════════════════════════════════════════
-  socials: {
     show: true,
-    eyebrow: 'More',
-    title: 'Find me elsewhere',
-    items: [
-      { icon: 'discord', label: 'Discord', url: '', handle: '@._maple1' },  // url '' = your profile link
-      { icon: 'email', label: 'Email', url: 'mailto:undeadisop@gmail.com', handle: '' },
-      // { icon: 'github', label: 'GitHub', url: 'https://github.com/IshanToshniwal', handle: '' },
-      // { icon: 'youtube', label: 'YouTube', url: 'https://youtube.com/@yourchannel', handle: '' },
+    navLabel: 'Servers',
+    eyebrow: '02 · *servers*',        // tiny label above the title. '' hides it
+    title: 'where i *work*',          // put *stars* around a word to make it fancy italic
+    subtitle: 'servers i help run',
+    showOnline: true,
+    showMembers: true,
+    hideBroken: true,                // hide servers whose invite expired
+    joinText: 'Join',
+    list: [
+      { invite: 'Gm3AtHPzeV', role: 'Founder' },            // Leaf Advertising
+      { invite: 'NZ5qfyQUNc', role: 'Director Executive' }, // Free Promotions
+      { invite: 'adverts',    role: 'Trial Moderator' },    // Obsidian Advertising
+      { invite: 'nDYAGjKdx2', role: 'Moderator' },          // Steal cash from others
+      { invite: 'ShmeDYqrUs', role: 'Moderator' },
+      { invite: 'hhuN5Sxc4',  role: 'Moderator' },
+      { invite: '7xx9zZVDMa', role: 'Server Builder' },     // Jane and Joe Club
+      // { invite: 'recruitments', role: 'Former Staff' },  // GenreHub
     ],
   },
 
   // ══════════════════════════════════════════════════════════════════════════
-  //  7. EXTRA SECTIONS (optional) — appear after Socials. type: 'text' · 'list' · 'cards'
+  //  7. BOT PAGE
   // ══════════════════════════════════════════════════════════════════════════
-  sections: [
-    { type: 'cards', id: 'services', eyebrow: 'Services', title: 'What I can do', cards: [
-      { title: 'Moderation', text: 'Clean ad channels, fair warnings, calm chats — consistent rules every day.' },
-      { title: 'Advertising & partnerships', text: 'Partner outreach, ad-channel setup, bump & promo systems that stay spam-free.' },
-      { title: 'Staff teams', text: 'Onboarding, roles, guides and ModMail so new staff know exactly what to do.' },
-      { title: 'Bots & setup', text: 'StaffHub, tickets, ModMail, auto-roles and custom utility bots for your server.' },
-    ] },
-  ],
+  bot: {
+    show: true,
+    navLabel: 'StaffHub',
+    eyebrow: '03 · *bot*',
+    title: 'my *bot*',
+    name: 'StaffHub',
+    tagline: 'Staff management bot · private, set up by me',
+    icon: '',                        // image link, '' = emoji
+    emoji: '🧑‍💼',
+    healthUrl: 'https://staff-utility.apps.bot-hosting.cloud/health', // live online badge. '' hides it
+    summary: 'Runs the whole staff pipeline: people apply, managers review, accepted staff get verified with the right roles and nickname, and promotions, strikes, breaks and activity are tracked automatically from a web dashboard.',
+    highlights: ['Admin dashboard', 'Live roster', 'Image cards', 'Components V2', 'Single or dual server'],
+    features: [
+      { icon: '📝', title: 'Applications', text: 'Custom questions. Accept, deny or interview in one click.' },
+      { icon: '🪪', title: 'Verification', text: 'Pick a position; roles and nickname set in both servers.' },
+      { icon: '⬆️', title: 'Promotions', text: 'Roles swap and an announcement posts automatically.' },
+      { icon: '⚠️', title: 'Strikes', text: 'Strike limit with alert, demote or remove actions.' },
+      { icon: '🌴', title: 'Breaks (LOA)', text: 'LOA role added and removed on the return date.' },
+      { icon: '📈', title: 'Activity', text: 'Leaderboard and a weekly inactive-staff report.' },
+    ],
+    access: {
+      title: 'Want StaffHub in your server?',
+      text: 'It is locked to my account, so there is no invite link. DM me and I will set it up with you.',
+      button: 'DM me to get it',
+      url: '',                       // '' = your Discord profile
+    },
+  },
 
   // ══════════════════════════════════════════════════════════════════════════
-  //  8. FOOTER
-  // ══════════════════════════════════════════════════════════════════════════
-  footer: { show: true, text: 'Made by Leafy · DM me on Discord' },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  //  9. LOOK — colours, glass, fonts
+  //  8. COLOURS & FONTS
   // ══════════════════════════════════════════════════════════════════════════
   theme: {
-    background: '#06100c',
-    text: '#ffffff',
-    muted: '#9fb5a8',
-    accent: '#34d399',      // solid buttons, active nav link, highlights
-    accentText: '#000000',
-    online: '#23a55a', idle: '#f0b232', dnd: '#f23f43', offline: '#5b5b66',
-    blobs: [                // glowing colour blobs. x / y in % of the screen, size in px, opacity 0–1. blobs: [] = plain background
-      { color: '#16a34a', x: -5, y: -10, size: 620, opacity: .7 },
-      { color: '#0d9488', x: 95, y: 15, size: 520, opacity: .7 },
-      { color: '#84cc16', x: 45, y: 110, size: 520, opacity: .4 },
-    ],
-    blobBlur: 90,
-    glass: { opacity: .06, blur: 24, border: .14, radius: 28, tileRadius: 22, shadow: true },
-    buttonRadius: 999,
-    chipRadius: 999,
-    font: 'Sora',           // any Google Font
-    nameSize: 54,
-    nameWeight: 800,
-    maxWidth: 1240,
+    accent: '#4ade80',               // main green (buttons, icons, glows)
+    accent2: '#22c55e',              // second green (gradients)
+    accent3: '#bef264',              // lime highlight (name shimmer, sparkles)
+    background: '#030604',           // page background
+    card: '#0a110c',                 // card colour
+    cardOpacity: 0.78,               // 0 = see-through glass, 1 = solid
+    cardBlur: 14,                    // glass blur in px
+    border: 0.14,                    // card border strength 0 to 1
+    radius: 26,                      // card corner roundness in px
+    text: '#f1fff5',
+    muted: '#8fa898',
+    font: 'Outfit',                  // any Google Font name
+    headingFont: 'Outfit',           // font for headings & your name
+    accentFont: 'Instrument Serif',  // fancy italic font for typed roles and *starred* words in titles. '' = off
+    nameSize: 52,                    // your name size in px (desktop)
+    fitToScreen: true,               // shrink pages slightly on short screens so nothing is cut off
   },
 
   // ══════════════════════════════════════════════════════════════════════════
-  //  10. EFFECTS & ANIMATIONS — every switch can be turned off
+  //  9. BACKGROUND
   // ══════════════════════════════════════════════════════════════════════════
-  effects: {
-    loader: true, loaderText: 'Loading {name}',
-    blobsDrift: true, blobsFollowCursor: true,
-    entrance: true, letterReveal: true, scrollReveal: true,
-    tilt: true, magneticButtons: true, customCursor: true,
-    avatarRing: true, avatarFloat: true, statusPulse: true, buttonShine: true, countUp: true,
-    starfield: true,                      // 3D starfield behind everything
-    orb: true,                            // big particle sphere behind the hero
-    orbColors: ['#d1fae5', '#0d9488'],    // mint → teal
-    lowPowerMobile: true,
+  background: {
+    leaves: {
+      show: true,
+      count: 28,                     // how many leaves fall at once (phones use about half)
+      minSize: 12,
+      maxSize: 28,
+      speed: 1,                      // 0.5 = slow, 2 = fast
+      opacity: 0.8,
+      colors: ['#4ade80', '#22c55e', '#16a34a', '#86efac', '#bef264', '#15803d'],
+      mouseRepel: true,              // leaves move away from your mouse
+    },
+    fireflies: { show: true, count: 34, color: '#d9f99d' },
+    snow:      { show: false, count: 40 },
+    aurora:    { show: true, colors: ['#16a34a', '#0d9488', '#65a30d'], opacity: 0.22 }, // soft moving glow
+    rays:      { show: true, opacity: 0.6 },    // soft light rays from the top
+    vignette:  { show: true },                  // darker edges
+    grain:     { show: true, opacity: 0.05 },   // subtle film grain
   },
 
   // ══════════════════════════════════════════════════════════════════════════
-  //  11. PAGE INFO (browser tab + link previews in Discord)
+  //  10. ANIMATIONS: turn any of them off
+  // ══════════════════════════════════════════════════════════════════════════
+  animations: {
+    speed: 1,                        // multiplies all UI animation speeds. 0.5 = slower, 1.5 = faster
+    entrance: true,                  // cards float in when a page appears
+    typewriter: true,                // roles typed under your name
+    nameShimmer: true,               // light sweeps across your name
+    avatarOrbit: true,               // little leaves orbit your avatar
+    spotlight: true,                 // cards glow where your mouse is
+    tilt: true,                      // cards tilt slightly with the mouse
+    magnetic: true,                  // buttons pull toward the mouse
+    countUp: true,                   // server numbers count up
+    vinylSpin: true,                 // record spins while music plays
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  //  11. CURSOR & CLICKS
+  // ══════════════════════════════════════════════════════════════════════════
+  cursor: {
+    trail: true,                     // tiny leaves follow your mouse (desktop)
+    clickBurst: true,                // clicking anywhere pops out leaves
+    burstCount: 10,
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  //  12. PAGE INFO
   // ══════════════════════════════════════════════════════════════════════════
   meta: {
-    title: '',              // browser tab title. '' = "<name> — portfolio"
-    description: 'Leafy — Discord moderator and developer of StaffHub, a staff-management bot set up privately for servers.',
-    // LINK PREVIEWS (the card Discord shows when the link is pasted) are read from index.html WITHOUT JavaScript,
-    // so they are hard-coded there: og:title, og:description, og:image (og.png in the repo) and oembed.json.
-    // To change them, edit those lines near the top of index.html and/or replace og.png (1200×630).
-    // The three below only update the live page's tags (for tools that run JS); leave '' to keep the static ones.
-    ogTitle: '', ogDescription: '', ogImage: '',
-    favicon: '',            // '' = your avatar
-    themeColor: '',         // mobile browser bar colour. '' = background colour
+    title: 'Leafy 🍃',               // browser tab title
+    profileNavLabel: 'Profile',      // label in the bottom dock
+    scrollHint: 'scroll',            // tiny hint on the first page. '' hides it
+    footer: 'grown by Leafy 🍃',      // text at the bottom of the last page. '' hides it
   },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  //  12. CUSTOM CSS (advanced)
-  // ══════════════════════════════════════════════════════════════════════════
-  customCss: '',
 };
