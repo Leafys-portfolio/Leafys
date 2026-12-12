@@ -147,12 +147,13 @@ window.BIO = {
     joinText: 'Join',
     list: [
       { invite: 'Gm3AtHPzeV', role: 'Founder' },            // Leaf Advertising
-      { invite: 'BgnTUrh2PX', role: 'Aadvertise Your Server' }, // AYS
+      { invite: 'BgnTUrh2PX', role: 'Helper' }, // AYS
       { invite: 'ua-advertising-983389622593802290',    role: 'Developer' },    // Obsidian Advertising
-      { invite: 'nDYAGjKdx2', role: 'Moderator' },          // Steal cash from others
-      { invite: 'ShmeDYqrUs', role: 'Moderator' },
-      { invite: 'hhuN5Sxc4',  role: 'Moderator' },
-      { invite: '7xx9zZVDMa', role: 'Server Builder' },     // Jane and Joe Club
+      { invite: 'XuYNehJfCW', role: 'Developer' },          // Steal cash from others
+      { invite: '4PMVHz3yRK', role: 'Trial Moderator' },    // Mucher
+      { invite: 'KkFhDcq52z',  role: 'Trail Moderator' },   // m2c
+      { invite: '4mjbQBtHQ4', role: 'Administrator' },     // fish guy
+      { invite: 'nJZvn4jUuN', role: 'Developer' },
       // { invite: 'recruitments', role: 'Former Staff' },  // GenreHub
     ],
   },
